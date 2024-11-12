@@ -1,0 +1,111 @@
+{| class="fandom-table"
+|+
+!Tower
+!Classic (BTD1-3)
+!BTD4
+!BTD5
+!Notes
+|-
+| rowspan="2" |All Towers
+|Max Tier 2
+|Max Tier 3
+|Max Tier 4
+|
+|-
+|No Camo/Regrow reliant upgrades.
+| --
+| --
+|
+|-
+|All Heros
+|Purple weaknesses are converted to Black weaknesses.
+| --
+| --
+|
+|-
+|Basic Dart Monkey
+| colspan="3" | -1 Pierce<ref group="Notes">Still affected by the '''[https://bloons.fandom.com/wiki/Extra_Dart_Pops Extra Dart Pops]''' Monkey Knowledge. When this MK is active, Dart Monkeys will have 2 pierce.</ref>
+|
+|-
+|Spike-O-Pult
+|xx
+| colspan="2" | -1 Damage
+|Juggernaut is also affected.
+|-
+|Basic Boomerang
+| -2 Pierce
+| colspan="2" | -1 Pierce
+|
+|-
+|Red Hot Rangs
+| colspan="3" | -1 Damage
+|
+|-
+|Heavy Bombs
+| colspan="3" | -1 Damage, +5 Pierce
+|Really Big Bombs deals 2 damage.
+|-
+|Super Range Tacks
+| colspan="3" | -3 Pierce
+| rowspan="2" |Super Range Tacks' Pierce moved to Blade Shooter
+|-
+|Blade Shooter
+|xx
+| colspan="2" | +3 Pierce
+|-
+|Basic Ice Monkey
+| colspan="3" | -1 Damage
+| rowspan="3" | -1 Damage without Cold Snap or Re-Freeze
+|-
+|Cold Snap
+| colspan="3" rowspan="2" | +1 Damage
+|-
+|Re-Freeze
+|-
+|All Military Monkeys
+|Disabled
+| --
+| --
+|-
+|Mortar Monkey
+| colspan="3" | -1 Damage, +15 Pierce
+|Revert the 39.0 Change.
+Bloon Buster deals 2 damage
+|-
+|Wizard Monkey
+| colspan="3" | +75 Cost, -1 Pierce
+|Balanced to be like a Dart Monkey with Laser Blasts
+|-
+|Wall of Fire
+|Cannot pop Blacks.
+| --
+| --
+|Blacks don't instantly remove the Wall of Fire like Purples
+|-
+| rowspan="2" |Glue Trap (PowersInShop-GlueTrap)
+| Cost locked to 40
+| Cost locked to 10
+| xx
+|-
+| colspan="3" |Pierce locked to 10 
+|
+|-
+| rowspan="2" |"Exploding Pineapple" (PowersInShop-MoabMine)
+| colspan="3" | Places a 0-2-0 Ace's Pineapple instead of a Moab Mine. Has +3 damage to Moab-Class instead of +1 damage to Camo.
+| 
+|-
+| colspan="3" | Cost locked to 20
+|
+|-
+| rowspan="2" |Glue Trap (PowersInShop-GlueTrap)
+| Cost locked to 40
+| Cost locked to 10
+| xx
+|-
+| colspan="3" |Pierce locked to 20 
+|
+|-
+! colspan="2" |xx = Upgrade Unavalible
+! colspan="3" | -- = No Change
+|}
+<references group="Notes" />
